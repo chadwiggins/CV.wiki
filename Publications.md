@@ -32,7 +32,31 @@
 <!--Abstract-->
 <a class="btn btn-default btn-xs" data-toggle="collapse" href="#abstract_19" role="button">Absract</a> | 
 <!--PDF-->
-<a class="btn btn-default btn-xs" href="Insert PDF URL" download>PDF</a></p>
+<a class="btn btn-default btn-xs" href="https://www.dropbox.com/s/mt5fht4qzf984hh/2020- Andersen- Recruitment strategy for potential COVID019 CP donors.pdf?dl=0" download>PDF</a></p>
 <p></p>
 
+ <td style="text-align:left;"> 
+<!--Authors-->K Uchida, SE Baker, <b>CC Wiggins</b>, JW Senefeld, JRA Shepherd, MR Trennery, ZA Buchholtz, CR Haider, D Holmes, MJ Joyner, TB Curry.
+<!--Title-->A novel method to measure transient impairments in cognitive function during acute bouts of hypoxia.
+<!--Journal--><i>Aerosp Med Hum Perform.</i>
+<!--Year-->2020.
+<!--Issue Info-->91(11): 839-844.
+<p> 
+<!--Abstract-->
+<a class="btn btn-default btn-xs" data-toggle="collapse" href="#abstract_19" role="button">Absract</a> | 
+<!--PDF-->
+<a class="btn btn-default btn-xs" href="https://www.dropbox.com/s/e3a4advn84f2su3/2020- Uchida- A novel method to measure transient impairments in cognitive function during acute bouts of hypoxia.pdf?dl=0" download>PDF</a></p>
+<p></p>
+
+ <td style="text-align:left;"> 
+<!--Authors-->
+<!--Title-->
+<!--Journal--><i></i>
+<!--Year-->
+<!--Issue Info--><p> 
+<!--Abstract-->
+<a class="btn btn-default btn-xs" data-toggle="collapse" href="#abstract_19" role="button">Absract</a> | 
+<!--PDF-->
+<a class="btn btn-default btn-xs" href="Insert PDF URL" download>PDF</a></p>
+<p></p>
   </tr>
