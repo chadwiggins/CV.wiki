@@ -11,7 +11,7 @@ Heat versus altitude training: different mechanisms for improved endurance perfo
 2020. 
 <!--Issue Info-->In Press<p> 
 <!--Abstract-->
-<a class="btn btn-default btn-xs" data-toggle="collapse" href="#abstract_4" role="button">Absract</a> | 
+<a class="btn btn-default btn-xs" data-toggle="collapse" href="#abstract_19" role="button">Absract</a> | 
 <!--PDF-->
 <a class="btn btn-default btn-xs" href="https://www.dropbox.com/s/cspp9l2wfnmxx7b/2021- Baranauskas- Heat versus altitude training for endurance performance at sea-level.pdf?dl=0" download>PDF</a></p>
 <p></p>
